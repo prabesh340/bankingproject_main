@@ -14,4 +14,7 @@ app.use(cookieParser());
 app.use("/api/auth", authRouter);
 app.use("/api/accounts",accountRouter)
 app.use("/api/transactions",transactionRouter)
+app.get("/", (req, res) => {
+  res.send("Welcome to the Banking API");
+});
 export default app;
